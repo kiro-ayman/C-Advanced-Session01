@@ -9,6 +9,23 @@
             // generic class : allow you to write class and datatype is specified when you create an instance of the class
             // we use generics because it allows us to create a class that can work with any data type providing type safety and reusability.
             #endregion
+
+
+
+            #region Q2
+            //container class contain get and add
+            Container<int> intContainer = new Container<int>();
+            Container<string> stringContainer = new Container<string>();
+            #endregion
+
+            #region Q3
+            //multiple type parameters: mean you can pass 2 diffrent types in prammter like int and string 
+            Pair<int, string> pair = new Pair<int, string>(1, "One");
+            Pair<string, double> pair2 = new Pair<string, double>("Pi", 3.14);
+            #endregion
+
+
+
         }
     }
 }
