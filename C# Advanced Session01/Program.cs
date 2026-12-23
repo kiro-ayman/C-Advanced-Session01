@@ -31,6 +31,22 @@
             Swap.swap<int>(ref x, ref y);
             #endregion
 
+            #region Q5
+            int max = FindMax<int>(10, 20);
+            Console.WriteLine($"Max of 10 and 20 is: {max}");
+            string maxString = FindMax<string>("apple", "bananaaa");
+            Console.WriteLine($"Max of 'apple' and 'bananaaa' is: {maxString}");
+            #endregion
+
         }
+
+        #region Q5 find max metod
+        public static T FindMax<T>(T a, T b) where T : IComparable<T>
+        {
+            return a.CompareTo(b) > 0 ? a : b;
+        }
+
+        #endregion
+
     }
 }
