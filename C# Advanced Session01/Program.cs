@@ -24,7 +24,12 @@
             Pair<string, double> pair2 = new Pair<string, double>("Pi", 3.14);
             #endregion
 
-
+            #region Q4
+            // generic method : allow you to write method and datatype is specified when you pass prammter type 
+            int x = 10;
+            int y = 15;
+            Swap.swap<int>(ref x, ref y);
+            #endregion
 
         }
     }
