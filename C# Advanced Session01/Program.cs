@@ -69,8 +69,15 @@ namespace C__Advanced_Session01
             //Interface_constraint<Container<int>> interfaceConstraint2 = new Interface_constraint<Container<int>>();/*error bec container dont implment icomparble*/
             #endregion
 
+            #region Q11
+            // T must be from base class or it drived 
+            Base_class_constraint<Container<int>> baseClassConstraint = new Base_class_constraint<Container<int>>();
+            #endregion
 
-
+            #region Q12
+            //You can apply multiple constraints to a generic type parameter using where and separate constraints with commas
+            Multiple_constraints<Container<int>> multipleConstraints = new Multiple_constraints<Container<int>>();
+            #endregion
         }
 
 
