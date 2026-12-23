@@ -56,7 +56,14 @@ namespace C__Advanced_Session01
             Class_constraint<string> ClassConstraint2 = new Class_constraint<string>();
             #endregion
 
+            #region Q9
+            // T must have prammterless constructor
+            New_constraint<int> paramConstraint = new New_constraint<int>();
+            New_constraint<Container<string>> paramConstraint2 = new New_constraint<Container<string>>();
+           // New_constraint<Pair<int,int>> paramConstraint3 = new New_constraint<Pair<int ,int>>(); /*error bec dont contain prammterless*/
 
+
+            #endregion
 
         }
 
