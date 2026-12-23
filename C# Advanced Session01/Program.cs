@@ -50,6 +50,14 @@ namespace C__Advanced_Session01
             //Struct_constraint<string> structConstraint2 = new Struct_constraint<string>(); /*error because string is a reference type */
             #endregion
 
+            #region Q8
+            // its constrain allow only refrence type must be class type 
+            //Class_constraint<int> classConstraint = new Class_constraint<int>();  /*error because int is a value type */
+            Class_constraint<string> ClassConstraint2 = new Class_constraint<string>();
+            #endregion
+
+
+
         }
 
 
