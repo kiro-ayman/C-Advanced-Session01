@@ -78,6 +78,18 @@ namespace C__Advanced_Session01
             //You can apply multiple constraints to a generic type parameter using where and separate constraints with commas
             Multiple_constraints<Container<int>> multipleConstraints = new Multiple_constraints<Container<int>>();
             #endregion
+
+            #region Q13
+            //returns the default value of a type T
+            #endregion
+
+            #region Q14
+            SafeList<int> numbers = new SafeList<int>();
+            Console.WriteLine(numbers.Get(5));  
+
+            #endregion
+
+
         }
 
 
