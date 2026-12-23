@@ -1,4 +1,6 @@
-﻿namespace C__Advanced_Session01
+﻿using C__Advanced_Session01.constrains_classes;
+
+namespace C__Advanced_Session01
 {
     internal class Program
     {
@@ -40,6 +42,12 @@
 
             #region Q6
             // generic interface : allowing different classes to implement the same interface with different data types.
+            #endregion
+
+            #region Q7
+            // its constrain allow only value type must be struct type 
+            Struct_constraint<int> structConstraint = new Struct_constraint<int>();
+            //Struct_constraint<string> structConstraint2 = new Struct_constraint<string>(); /*error because string is a reference type */
             #endregion
 
         }
