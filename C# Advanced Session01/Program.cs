@@ -60,10 +60,16 @@ namespace C__Advanced_Session01
             // T must have prammterless constructor
             New_constraint<int> paramConstraint = new New_constraint<int>();
             New_constraint<Container<string>> paramConstraint2 = new New_constraint<Container<string>>();
-           // New_constraint<Pair<int,int>> paramConstraint3 = new New_constraint<Pair<int ,int>>(); /*error bec dont contain prammterless*/
-
-
+            // New_constraint<Pair<int,int>> paramConstraint3 = new New_constraint<Pair<int ,int>>(); /*error bec dont contain prammterless*/
             #endregion
+
+            #region Q10
+            // T must implement this interface 
+            Interface_constraint<int> interfaceConstraint = new Interface_constraint<int>();
+            //Interface_constraint<Container<int>> interfaceConstraint2 = new Interface_constraint<Container<int>>();/*error bec container dont implment icomparble*/
+            #endregion
+
+
 
         }
 
